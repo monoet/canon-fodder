@@ -1,0 +1,266 @@
+{
+  "agents": {
+    "baton": {
+      "everyday": {
+        "dawn": "baton-routing-sync",
+        "midday": "baton-control-panel-pass",
+        "dusk": "baton-routing-sync",
+        "night": "baton-control-panel-pass"
+      }
+    },
+    "gauge": {
+      "everyday": {
+        "dawn": "gauge-check-comms",
+        "midday": "gauge-check-comms",
+        "dusk": "gauge-check-comms",
+        "night": "gauge-check-comms"
+      }
+    },
+    "kestrel": {
+      "everyday": {
+        "dawn": "kestrel-daily-observe",
+        "midday": "kestrel-weekly-synthesis-prep",
+        "dusk": "kestrel-daily-observe",
+        "night": "kestrel-weekly-synthesis-prep"
+      }
+    },
+    "briar": {
+      "everyday": {
+        "dawn": "briar-character-brief",
+        "midday": "briar-character-brief",
+        "dusk": "briar-character-brief",
+        "night": "briar-character-brief"
+      }
+    },
+    "prism": {
+      "everyday": {
+        "dawn": "prism-execute-craft-research",
+        "midday": "prism-execute-craft-research",
+        "dusk": "prism-execute-craft-research",
+        "night": "prism-execute-craft-research"
+      }
+    },
+    "spindle": {
+      "everyday": {
+        "dawn": "spindle-side-quest",
+        "midday": "spindle-side-quest",
+        "dusk": "spindle-side-quest",
+        "night": "spindle-side-quest"
+      }
+    },
+    "quill": {
+      "everyday": {
+        "dawn": "quill-structure-audit",
+        "midday": "quill-structure-audit",
+        "dusk": "quill-structure-audit",
+        "night": "quill-structure-audit"
+      }
+    },
+    "meridian": {
+      "everyday": {
+        "dawn": "meridian-world-structure-pass",
+        "midday": "meridian-world-structure-pass",
+        "dusk": "meridian-world-structure-pass",
+        "night": "meridian-world-structure-pass"
+      }
+    },
+    "beacon": {
+      "everyday": {
+        "dawn": "beacon-externalization-pass",
+        "midday": "beacon-externalization-pass",
+        "dusk": "beacon-externalization-pass",
+        "night": "beacon-externalization-pass"
+      }
+    },
+    "reed": {
+      "everyday": {
+        "dawn": "reed-conversation-topology",
+        "midday": "reed-conversation-topology",
+        "dusk": "reed-conversation-topology",
+        "night": "reed-conversation-topology"
+      }
+    },
+    "tinker": {
+      "everyday": {
+        "dawn": "tinker-item-brief",
+        "midday": "tinker-item-brief",
+        "dusk": "tinker-item-brief",
+        "night": "tinker-item-brief"
+      }
+    }
+  },
+  "plans": {
+    "baton-routing-sync": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "routing_sync",
+        "fallback": "control_panel_pass"
+      },
+      "support_a": {
+        "action": "check_comms"
+      }
+    },
+    "baton-control-panel-pass": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "control_panel_pass",
+        "fallback": "control_panel_pass"
+      },
+      "support_a": {
+        "action": "check_comms"
+      }
+    },
+    "gauge-check-comms": {
+      "comms": "normal",
+      "support_a": {
+        "action": "check_comms"
+      }
+    },
+    "kestrel-daily-observe": {
+      "comms": "silent",
+      "focus_a": {
+        "action": "daily_observe",
+        "fallback": "weekly_synthesis_prep"
+      }
+    },
+    "kestrel-weekly-synthesis-prep": {
+      "comms": "silent",
+      "focus_a": {
+        "action": "weekly_synthesis_prep",
+        "fallback": "weekly_synthesis_prep"
+      }
+    },
+    "briar-character-brief": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "character_brief",
+        "fallback": "canon_weave",
+        "mode": "expansion"
+      },
+      "focus_b": {
+        "action": "canon_weave",
+        "fallback": "contradiction_audit",
+        "mode": "maintenance"
+      },
+      "support_a": {
+        "action": "check_comms"
+      }
+    },
+    "prism-execute-craft-research": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "execute_craft_research",
+        "fallback": "execute_craft_research"
+      },
+      "focus_b": {
+        "action": "deposit_craft_intel",
+        "fallback": "deposit_craft_intel"
+      },
+      "support_a": {
+        "action": "check_comms"
+      }
+    },
+    "spindle-side-quest": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "side_quest",
+        "fallback": "region_arc",
+        "mode": "expansion"
+      },
+      "focus_b": {
+        "action": "region_arc",
+        "fallback": "side_quest",
+        "mode": "maintenance"
+      },
+      "support_a": {
+        "action": "check_comms"
+      }
+    },
+    "quill-structure-audit": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "structure_audit",
+        "fallback": "registry_sync",
+        "mode": "expansion"
+      },
+      "focus_b": {
+        "action": "registry_sync",
+        "fallback": "registry_sync",
+        "mode": "maintenance"
+      },
+      "support_a": {
+        "action": "check_comms"
+      }
+    },
+    "meridian-world-structure-pass": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "world_structure_pass",
+        "fallback": "area_inference_pass",
+        "mode": "expansion"
+      },
+      "focus_b": {
+        "action": "area_inference_pass",
+        "fallback": "area_inference_pass",
+        "mode": "maintenance"
+      },
+      "support_a": {
+        "action": "check_comms"
+      },
+      "support_b": {
+        "action": "pulse_status"
+      }
+    },
+    "beacon-externalization-pass": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "externalization_pass",
+        "fallback": "publish_queue_triage",
+        "mode": "expansion"
+      },
+      "focus_b": {
+        "action": "publish_queue_triage",
+        "fallback": "publish_queue_triage",
+        "mode": "maintenance"
+      },
+      "support_a": {
+        "action": "check_comms"
+      }
+    },
+    "reed-conversation-topology": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "conversation_topology",
+        "fallback": "thread_integrity_pass",
+        "mode": "expansion"
+      },
+      "focus_b": {
+        "action": "coverage_audit",
+        "fallback": "thread_integrity_pass",
+        "mode": "maintenance"
+      },
+      "support_a": {
+        "action": "check_comms"
+      },
+      "support_b": {
+        "action": "pulse_status"
+      }
+    },
+    "tinker-item-brief": {
+      "comms": "normal",
+      "focus_a": {
+        "action": "item_brief",
+        "fallback": "reward_frame",
+        "mode": "expansion"
+      },
+      "focus_b": {
+        "action": "reward_frame",
+        "fallback": "item_brief",
+        "mode": "maintenance"
+      },
+      "support_a": {
+        "action": "check_comms"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Local worlds, author decisions and editor state
+/vault/
+.obsidian/
+.trash/
+*.canvas
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.local
+.DS_Store
+Thumbs.db
+node_modules/
+coverage/

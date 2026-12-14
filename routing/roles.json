@@ -1,0 +1,72 @@
+{
+  "baton": {
+    "title": "Conductor",
+    "role_class": "coordination",
+    "reviewers": []
+  },
+  "meridian": {
+    "title": "Cartographer",
+    "role_class": "production",
+    "reviewers": [
+      "briar"
+    ]
+  },
+  "briar": {
+    "title": "Naturalist",
+    "role_class": "production",
+    "reviewers": [
+      "meridian"
+    ]
+  },
+  "spindle": {
+    "title": "Quest designer",
+    "role_class": "production",
+    "reviewers": [
+      "meridian",
+      "briar"
+    ]
+  },
+  "reed": {
+    "title": "Dramatist",
+    "role_class": "production",
+    "reviewers": [
+      "briar",
+      "meridian",
+      "spindle"
+    ]
+  },
+  "tinker": {
+    "title": "Artificer",
+    "role_class": "production",
+    "reviewers": [
+      "spindle"
+    ]
+  },
+  "gauge": {
+    "title": "Playtester",
+    "role_class": "coordination",
+    "reviewers": [
+      "spindle"
+    ]
+  },
+  "prism": {
+    "title": "Craft critic",
+    "role_class": "meta",
+    "reviewers": []
+  },
+  "quill": {
+    "title": "Archivist",
+    "role_class": "coordination",
+    "reviewers": []
+  },
+  "kestrel": {
+    "title": "Observer",
+    "role_class": "meta",
+    "reviewers": []
+  },
+  "beacon": {
+    "title": "Production editor",
+    "role_class": "production",
+    "reviewers": []
+  }
+}

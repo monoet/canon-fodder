@@ -1,0 +1,14 @@
+{
+  "name": "lore-shift",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A recurring writers’ room for worldbuilding, with an author’s final say.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node lore.mjs check"
+  }
+}

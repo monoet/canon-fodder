@@ -1,0 +1,315 @@
+{
+  "version": 3,
+  "scheduling_mode": "abstract_windows",
+  "clock_policy": {
+    "timezone": "UTC",
+    "uncovered_hours_policy": "explicit_gap",
+    "uncovered_hours": [
+      {
+        "start": "02:00",
+        "end": "06:00",
+        "behavior": "no_slot_execution"
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "dawn",
+      "duration_hours": 5.0,
+      "start": "06:00",
+      "end": "11:00",
+      "wraps_next_day": false
+    },
+    {
+      "id": "midday",
+      "duration_hours": 5.0,
+      "start": "11:00",
+      "end": "16:00",
+      "wraps_next_day": false
+    },
+    {
+      "id": "dusk",
+      "duration_hours": 5.0,
+      "start": "16:00",
+      "end": "21:00",
+      "wraps_next_day": false
+    },
+    {
+      "id": "night",
+      "duration_hours": 5.0,
+      "start": "21:00",
+      "end": "02:00",
+      "wraps_next_day": true
+    }
+  ],
+  "window_density": {
+    "mode": "standard",
+    "high_density_windows": [
+      {
+        "id": "dawn_1",
+        "duration_hours": 1.25,
+        "start": "06:00",
+        "end": "07:15",
+        "wraps_next_day": false,
+        "matrix_key": "dawn",
+        "slot_profile": "orientation"
+      },
+      {
+        "id": "dawn_2",
+        "duration_hours": 1.25,
+        "start": "07:15",
+        "end": "08:30",
+        "wraps_next_day": false,
+        "matrix_key": "dawn",
+        "slot_profile": "full"
+      },
+      {
+        "id": "dawn_3",
+        "duration_hours": 1.25,
+        "start": "08:30",
+        "end": "09:45",
+        "wraps_next_day": false,
+        "matrix_key": "dawn",
+        "slot_profile": "full"
+      },
+      {
+        "id": "dawn_4",
+        "duration_hours": 1.25,
+        "start": "09:45",
+        "end": "11:00",
+        "wraps_next_day": false,
+        "matrix_key": "dawn",
+        "slot_profile": "full"
+      },
+      {
+        "id": "midday_1",
+        "duration_hours": 1.25,
+        "start": "11:00",
+        "end": "12:15",
+        "wraps_next_day": false,
+        "matrix_key": "midday",
+        "slot_profile": "full"
+      },
+      {
+        "id": "midday_2",
+        "duration_hours": 1.25,
+        "start": "12:15",
+        "end": "13:30",
+        "wraps_next_day": false,
+        "matrix_key": "midday",
+        "slot_profile": "full"
+      },
+      {
+        "id": "midday_3",
+        "duration_hours": 1.25,
+        "start": "13:30",
+        "end": "14:45",
+        "wraps_next_day": false,
+        "matrix_key": "midday",
+        "slot_profile": "full"
+      },
+      {
+        "id": "midday_4",
+        "duration_hours": 1.25,
+        "start": "14:45",
+        "end": "16:00",
+        "wraps_next_day": false,
+        "matrix_key": "midday",
+        "slot_profile": "full"
+      },
+      {
+        "id": "dusk_1",
+        "duration_hours": 1.25,
+        "start": "16:00",
+        "end": "17:15",
+        "wraps_next_day": false,
+        "matrix_key": "dusk",
+        "slot_profile": "full"
+      },
+      {
+        "id": "dusk_2",
+        "duration_hours": 1.25,
+        "start": "17:15",
+        "end": "18:30",
+        "wraps_next_day": false,
+        "matrix_key": "dusk",
+        "slot_profile": "full"
+      },
+      {
+        "id": "dusk_3",
+        "duration_hours": 1.25,
+        "start": "18:30",
+        "end": "19:45",
+        "wraps_next_day": false,
+        "matrix_key": "dusk",
+        "slot_profile": "full"
+      },
+      {
+        "id": "dusk_4",
+        "duration_hours": 1.25,
+        "start": "19:45",
+        "end": "21:00",
+        "wraps_next_day": false,
+        "matrix_key": "dusk",
+        "slot_profile": "full"
+      },
+      {
+        "id": "night_1",
+        "duration_hours": 1.25,
+        "start": "21:00",
+        "end": "22:15",
+        "wraps_next_day": false,
+        "matrix_key": "night",
+        "slot_profile": "full"
+      },
+      {
+        "id": "night_2",
+        "duration_hours": 1.25,
+        "start": "22:15",
+        "end": "23:30",
+        "wraps_next_day": false,
+        "matrix_key": "night",
+        "slot_profile": "full"
+      },
+      {
+        "id": "night_3",
+        "duration_hours": 1.25,
+        "start": "23:30",
+        "end": "00:45",
+        "wraps_next_day": true,
+        "matrix_key": "night",
+        "slot_profile": "full"
+      },
+      {
+        "id": "night_4",
+        "duration_hours": 1.25,
+        "start": "00:45",
+        "end": "02:00",
+        "wraps_next_day": false,
+        "matrix_key": "night",
+        "slot_profile": "async"
+      }
+    ],
+    "slot_profiles": {
+      "orientation": {
+        "comms_policy": "light",
+        "slot_type_restrictions": {
+          "focus_a": [
+            "pulse"
+          ]
+        }
+      },
+      "full": {},
+      "async": {
+        "comms_policy": "light"
+      }
+    }
+  },
+  "slot_contract": {
+    "slots": [
+      {
+        "id": "focus_a",
+        "role": "focus",
+        "required": true,
+        "allowed_action_types": [
+          "cron",
+          "pulse"
+        ],
+        "fallback_action_type": "cron"
+      },
+      {
+        "id": "focus_b",
+        "role": "focus",
+        "required": false,
+        "allowed_action_types": [
+          "cron",
+          "pulse"
+        ],
+        "fallback_action_type": "cron"
+      },
+      {
+        "id": "support_a",
+        "role": "support",
+        "required": true,
+        "allowed_action_types": [
+          "pulse",
+          "cron"
+        ]
+      },
+      {
+        "id": "support_b",
+        "role": "support",
+        "required": false,
+        "allowed_action_types": [
+          "pulse",
+          "cron"
+        ],
+        "gating_policy": {
+          "gate": "prior_valid_closure"
+        }
+      },
+      {
+        "id": "support_c",
+        "role": "support",
+        "required": false,
+        "allowed_action_types": [
+          "pulse",
+          "cron"
+        ]
+      },
+      {
+        "id": "review_a",
+        "role": "review",
+        "required": false,
+        "allowed_action_types": [
+          "cron",
+          "pulse"
+        ],
+        "fallback_action_type": "cron"
+      }
+    ]
+  },
+  "comms_policy_contract": {
+    "allowed_values": [
+      "normal",
+      "light",
+      "silent"
+    ]
+  },
+  "comms_budget_matrix": {
+    "standard": {
+      "production": {
+        "support_a": 1,
+        "support_b": 0,
+        "support_c": 0
+      },
+      "coordination": {
+        "support_a": 2,
+        "support_b": 1,
+        "support_c": 0
+      },
+      "meta": {
+        "support_a": 1,
+        "support_b": 0,
+        "support_c": 0
+      }
+    },
+    "high": {
+      "production": {
+        "support_a": 1,
+        "support_b": 0,
+        "support_c": 0
+      },
+      "coordination": {
+        "support_a": 3,
+        "support_b": 1,
+        "support_c": 0
+      },
+      "meta": {
+        "support_a": 2,
+        "support_b": 0,
+        "support_c": 0
+      }
+    }
+  }
+}
