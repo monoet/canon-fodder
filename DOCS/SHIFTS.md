@@ -35,7 +35,7 @@ node lore.mjs shift bells --roles baton,meridian,briar,spindle
 Run the command from the repository root with your own scheduler. For example, on a machine using UTC, this cron entry starts a round five minutes into each window. Supply your repository path and Node executable. The example assumes the `bells` thread already exists.
 
 ```cron
-5 6,11,16,21 * * * cd /path/to/lore-shift && /usr/bin/node lore.mjs shift bells --roles baton,meridian,briar,spindle
+5 6,11,16,21 * * * cd /path/to/canon-fodder && /usr/bin/node lore.mjs shift bells --roles baton,meridian,briar,spindle
 ```
 
 In Windows Task Scheduler, set the program to your Node executable, set the arguments to `lore.mjs shift bells --roles baton,meridian,briar,spindle`, and set **Start in** to the repository folder. Set local triggers to match the selected zone. Avoid overlapping runs.

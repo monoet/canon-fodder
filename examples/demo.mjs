@@ -23,7 +23,7 @@ export const sample = {
 // Use the same file and review APIs as an ordinary shift. All prose is prewritten.
 export function demo() {
   const parent = resolve(tmpdir())
-  const root = mkdtempSync(join(parent,'lore-shift-demo-'))
+  const root = mkdtempSync(join(parent,'canon-fodder-demo-'))
   try {
     const v = openVault(root)
     const id = 'ferry'
@@ -41,7 +41,7 @@ export function demo() {
     const {ticket} = inspect(v,id,candidate)
     const key = approve(v,id,candidate,ticket)
     return [
-      'LORE SHIFT    /    Offline rehearsal with prewritten replies and a simulated author decision.',
+      'CANON FODDER    /    Offline rehearsal with prewritten replies and a simulated author decision.',
       'SEED      '+sample.idea,
       'MERIDIAN  '+sample.route,
       'BRIAR     '+sample.person,

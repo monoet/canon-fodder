@@ -1,8 +1,8 @@
-# Lore Shift en español
+# Canon Fodder en español
 
 [Portada](../README.md) · [Ejemplo completo en inglés](WALKTHROUGH.md) · [Matriz de acciones](MATRIX.md)
 
-Una frase puede dar pie a una región, una criatura y una misión. En Lore Shift, los agentes trabajan por turnos sobre las mismas notas. Cada uno tiene una responsabilidad y puede dejar una pregunta para el siguiente. Tú decides qué pertenece al mundo.
+Una frase puede dar pie a una región, una criatura y una misión. En Canon Fodder, los agentes trabajan por turnos sobre las mismas notas. Cada uno tiene una responsabilidad y puede dejar una pregunta para el siguiente. Tú decides qué pertenece al mundo.
 
 ## Primera prueba
 

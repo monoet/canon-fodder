@@ -1,4 +1,4 @@
-# Working on Lore Shift
+# Working on Canon Fodder
 
 Start with Node.js 24 or later. Keep the toolkit portable and keep sample material original. Use a disposable folder for walkthroughs. Avoid including personal notes, model credentials, traces or real work orders in a change.
 

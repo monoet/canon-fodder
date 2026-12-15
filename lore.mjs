@@ -7,7 +7,7 @@ import { openVault, orders, prompt, reply, seed, shift, slug } from './runtime/v
 import { approve, infer, inspect, review } from './runtime/review.mjs'
 import { demo } from './examples/demo.mjs'
 
-const help = `Lore Shift · files in ./vault
+const help = `Canon Fodder · files in ./vault
 
   node lore.mjs demo
   node lore.mjs check

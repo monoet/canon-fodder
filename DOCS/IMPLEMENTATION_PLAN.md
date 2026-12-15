@@ -1,4 +1,4 @@
-# Lore Shift · first release
+# Canon Fodder · first release
 
 - [x] Identify the weekly matrix, action registry, role contracts and promotion rules.
 - [x] Port scheduling and the full roster into a clean, independent distribution.
