@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 472" role="img" aria-labelledby="title desc">
+<title id="title">From Obsidian Claw to Lore Shift</title><desc id="desc">Three historical artifacts, redrawn without game details: the action matrix, a 271-record discovery index, and a three-step path to author-approved canon.</desc>
+<rect width="1000" height="472" rx="23" fill="#11171b"/>
+<g font-family="system-ui,sans-serif">
+<text x="41" y="55" fill="#8bdbc2" font-size="17" letter-spacing="3">FIELD NOTES / OBSIDIAN CLAW</text>
+<text x="40" y="101" fill="#f7f3eb" font-size="37" font-weight="700">Three ideas that survived the rewrite</text>
+<g fill="#1c262b" stroke="#3c4e51"><rect x="40" y="132" width="292" height="277" rx="14"/><rect x="354" y="132" width="292" height="277" rx="14"/><rect x="668" y="132" width="292" height="277" rx="14"/></g>
+<g fill="#f7f3eb" font-size="24" font-weight="700"><text x="61" y="178">01 / Make a shift</text><text x="375" y="178">02 / Find it again</text><text x="689" y="178">03 / Decide canon</text></g>
+<g font-size="17" fill="#aebdc0"><text x="61" y="210">Weekly action matrix</text><text x="375" y="210">Historical discovery index</text><text x="689" y="210">One claim, three stages</text></g>
+<g fill="#304344"><rect x="61" y="241" width="119" height="39" rx="6"/><rect x="193" y="241" width="119" height="39" rx="6"/><rect x="61" y="290" width="119" height="39" rx="6"/><rect x="193" y="290" width="119" height="39" rx="6"/></g>
+<g fill="#d1eee3" font-size="16"><text x="78" y="266">Dawn</text><text x="209" y="266">Midday</text><text x="78" y="315">Dusk</text><text x="209" y="315">Night</text></g>
+<text x="375" y="321" fill="#8bdbc2" font-size="86" font-weight="650">271</text>
+<g fill="#304344"><rect x="689" y="237" width="248" height="31" rx="5"/><rect x="689" y="276" width="248" height="31" rx="5"/></g><rect x="689" y="315" width="248" height="31" rx="5" fill="#8bdbc2"/>
+<g font-size="16"><text x="705" y="258" fill="#d1eee3">Proposal</text><text x="705" y="297" fill="#d1eee3">Inference</text><text x="705" y="336" fill="#102b25" font-weight="700">Canon · author approved</text></g>
+<g fill="#aebdc0" font-size="16"><text x="61" y="375">Schedule ≠ completed work</text><text x="375" y="375">Indexed records ≠ approvals</text><text x="689" y="375">Review stays separate</text></g>
+<text x="41" y="447" fill="#aebdc0" font-size="14">Historical workflows redrawn for public release. The Quarry and Matrix Control UI are not bundled.</text>
+</g></svg>

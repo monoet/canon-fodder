@@ -47,4 +47,4 @@ El [recorrido completo](WALKTHROUGH.md) incluye los comandos de revisión, devol
 
 El reloj usa UTC por defecto. Para ver el horario de otra zona, prueba `node lore.mjs matrix --zone America/Bogota`. Puedes [programar turnos recurrentes](SHIFTS.md#schedule-a-shift). La instalación por sí sola no inicia procesos.
 
-Las notas personales quedan en `vault/`, fuera del seguimiento habitual de Git. Si conectas un modelo externo, comprueba qué datos podrá recibir. La licencia del proyecto sigue pendiente.
+Las notas personales quedan en `vault/`, fuera del seguimiento habitual de Git. Si conectas un modelo externo, comprueba qué datos podrá recibir. [Licencia MIT](../LICENSE).

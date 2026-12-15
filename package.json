@@ -2,6 +2,7 @@
   "name": "lore-shift",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "A recurring writers’ room for worldbuilding, with an author’s final say.",
   "type": "module",
   "engines": {

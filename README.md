@@ -1,6 +1,6 @@
 ![Lore Shift — eleven voices, you decide what’s true](DOCS/cover.svg)
 
-[Guía en español](DOCS/INICIO.md) · [Walk through a decision](DOCS/WALKTHROUGH.md) · [Run recurring shifts](DOCS/SHIFTS.md) · [Action matrix](DOCS/MATRIX.md)
+[Guía en español](DOCS/INICIO.md) · [Walk through a decision](DOCS/WALKTHROUGH.md) · [Run recurring shifts](DOCS/SHIFTS.md) · [Action matrix](DOCS/MATRIX.md) · [Project history](DOCS/HISTORY.md)
 
 **Lore Shift is a recurring writers’ room for game designers, authors and tabletop groups.** Give it a sentence. Each shift, specialists pick up the same thread, test it from different angles and leave notes for the next reader. You choose which claims become facts in your world.
 
@@ -15,6 +15,8 @@ You could accept the tide rule and keep the postmaster and the quest open. Each 
 Use **Node.js 24 or later**. There are no dependencies to install. The demo runs offline in a temporary folder with prewritten contributions and a simulated author decision.
 
 ```sh
+git clone https://github.com/monoet/lore-shift.git
+cd lore-shift
 node lore.mjs demo
 ```
 
@@ -59,6 +61,10 @@ One assistant can take these roles in sequence. You can also split them among pe
 | [Kestrel](agents/kestrel.md) | Process audit | Are we repeating ourselves? |
 | [Beacon](agents/beacon.md) | Production notes | What can we show without revealing a secret? |
 
+## Built from a working vault
+
+Lore Shift grew out of Obsidian Claw, a private agents’ room for an indie RPG. See the [three original experiments](DOCS/HISTORY.md): a weekly action matrix, a 271-record discovery index, and a review process that left canon up to the author.
+
 ## Under the hood
 
 ```sh
@@ -73,4 +79,4 @@ The [weekly matrix](routing/weekly_matrix.json) assigns work across dawn, midday
 
 The default `vault/` is ignored by Git. Lore Shift makes no network requests on its own. A writer you connect receives the thread and world context. Use a provider you trust with that material.
 
-Created by [monoet](https://github.com/monoet). **License pending.** This is a private preview.
+Created by [monoet](https://github.com/monoet). [MIT License](LICENSE).
